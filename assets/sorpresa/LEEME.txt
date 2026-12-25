@@ -1,0 +1,1 @@
+Copia aquí tu video (.mp4) o nota de voz (.mp3) y escribe su ruta en js/config.js, en la sección "sorpresa".
